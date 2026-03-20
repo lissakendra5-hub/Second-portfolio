@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Section</title>
+    <link rel="stylesheet" href="nerville.css">
+    <!-- Font Awesome for icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            margin: o;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #ffffff;
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        /* Red underline */
+        
+        .underline {
+            width: 60px;
+            height: 3px;
+            background-color: #e74c3c;
+            margin: 0 auto 60px;
+        }
+        /*container for 3 columns */
+        
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 120px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-box {
+            max-width: 250px;
+        }
+        
+        .contact-box i {
+            font-size: 30px;
+            color: #e74c3c;
+            margin-bottom: 20px;
+        }
+        
+        .contact-box h3 {
+            font-size: 18px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        
+        .contact-box p {
+            font-size: 18px;
+            color: #666;
+            margin: 0;
+        }
+        /* Responsive (for smaller screens) */
+        
+        @media (max-width:768px) {
+            .contact-container {
+                flex-direction: column;
+                gap: 40px
+            }
+        }
+        
+        .contact-form {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 400px;
+        }
+        
+        .contact-form h2 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-align: center;
+            color: #333;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+        
+        .contact-form input .contact-form teatarea {
+            width: 100%;
+            padding: 10%;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .contact-form textarea {
+            resize: none;
+            height: 100px;
+        }
+        
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #e74c3c;
+            color: #fff;
+            border: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color o.3s ease;
+        }
+        
+        .contact-form button:hover {
+            background-color: rgb(65, 6, 6);
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="navigation">
+            <div class="logo">
+                <img src="./images/logo.png" alt="logo">
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a active href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button style="display: grid;" id="hire">Hire Me</button>
+        </div>
+    </section>
+    <section class="contact">
+        <h2>Contact</h2>
+        <div class="underline"></div>
+        <div class="contact-container">
+            <!-- Phone -->
+            <div class="contact-box">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>+237 679 37 31 88</h3>
+                <p>Monday - Friday from 7am-5pm</p>
+            </div>
+            <!-- Address -->
+            <div class="contact-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Cameroon, Northwest</h3>
+                <p>Bamenda, mile 3 nkwen</p>
+            </div>
+            <!-- Email  -->
+            <div class="contact-box">
+                <i class="fa-solid fa-envelope"></i>
+                <h3>contact@domain.com</h3>
+                <p>Contact me every time!</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <h2>Get In Touch</h2>
+            <form>
+                <label for="name">Enter your name *</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Enter email adress *</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Enter your message *</label>
+                <textarea id="message" name="message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Attleboro High School-Registration Form</title>
+        <style>
+            body{
+                font family:Arial,sans-serif;
+                margin: 40px;
+            }
+            h1,h2 {
+                text-align: center;
+            }
+            .section{
+                margin-top: 20px;
+            }
+            label {
+                display: inline-block;
+                width: 108px;
+                margin-bottom: 6px;
+            }
+            input[type="text"],
+            input[type="email"],
+            input[type="date"],
+            input[type="tel"] {
+                width: 108px;
+                padding: 4px;
+                margin-bottom: 8px;
+            }
+            .small-input {
+                width: 100px;
+            }
+            .checkbox-group {
+                margin-left: 20px;
+            }
+            .submit-btn{
+                margin-top: 20px;
+                padding: 10px 20px;
+                font-size: 16px;
+            }
+            hr{
+                margin-top: 20;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>ATTLEBORO HIGH SCHOOL</h1>
+        <h2>New Student Registration Form</h2>
+        <p style="text-align: center;"><strong>PLEASE PRINT LEGIBLY</strong></p>
+        <form>
+            <div class="section">
+            <h3>Student Information</h3>
+            <label>Last name:</label><input type="text" name="Last">
+            <label>First name:</label><input type="text" name="First">
+            <label>Middle name:</label><input type="text" class="small-input"name="Middle"><br>
+            <label>Home Adress:</label><input type="text" name="address">
+            <label>city:</label><input type="text" class="small-input"name="city">
+            <label>state:</label><input type="text" class="small-input"name="state">
+            <label>zip code:</label><input type="text" class="small-input"name="zip"><br>
+            <label>Student Email Address:</label><input type="email" name="email"><br>
+            <label>Home Phone:</label><input type="tel" name="homephone">
+            <label>Date of Birth:</label><input type="date" name="dob">
+            <label>Gender:</label><input type="radio" name="gender"value="Male">M  <input type="radio" name="gender"value="Female">F<br>
+            <label>Place of Birth (city or State):</label><input type="text" name="birthplace">
+            <label>Country (If not USA):</label><input type="text" name="country"><br>
+            </div>
+            <hr>
+            <div class="section">
+            <h3>Parent/Guardian Information</h3> 
+            <h4>Mother/Guardian</h4> 
+            <label>Last name:</label><input type="text" name="motherlast"> 
+            <label>First name:</label><input type="text" name="motherFirst"><br>
+            <label>Adress (If different):</label><input type="text" name="motherAddress"><br>
+            <label>Home Phone:</label><input type="tel" name="motherHome"> 
+            <label>Cell Phone:</label><input type="tel" name="motherCell"><br>
+            <label>Email:</label><input type="email" name="motherEmail"><br>
+            <label>Place of Employment:</label><input type="text" name="motherWork">
+            <label>Work Phone:</label><input type="tel" name="motherWorkPhone"><br>
+            <h4>Father/Guardian</h4>    
+            <label>Last name:</label><input type="text" name="fatherlast"> 
+            <label>First name:</label><input type="text" name="fatherlast"><br> 
+            <label>Adress (If different):</label><input type="text" name="fatherAddress"><br>
+            <label>Home Phone:</label><input type="tel" name="fatherHome">
+            <label>Cell Phone:</label><input type="tel" name="fatherCell"><br>
+            <label>Email:</label><input type="email" name="fatherEmail"><br>
+            <label>Place of Employment:</label><input type="text" name="fatherWork">
+            <label>Work Phone:</label><input type="tel" name="fatherWorkPhone"><br>
+        </div>
+        <hr>
+        <div class="section">
+            <h3>Automated Message Preference</h3>
+            <p>This pertains to both school closures and emergency messages durig the school day.</p>
+            <labe>Best Phone Number for automated call</labe><input type="tel" name="autophone":><br>
+            <labe>Best Email for automated call</labe><input type="email" name="autoemail":><br>
+        </div>
+        <hr>
+        <div class="section">
+        <h3> Military Family status</h3><head>Please check the appropriate box if this student is a child</head>
+        <div class="checkbox-group">
+         <input type="checkbox" name="military1">
+         An active duty member of the uniformed sevices. National Guard of Reserves<br><br>
+        <input type="checkbox" name="military2">
+        A member of the veteran medically discharged or retired within one year<br><br>
+        <input type="checkbox" name="military3">
+        A member of the uniformed services. National Guard or Reserves who died on active duty  
+        </div>    
+        </div>
+        <input type="submit" value="submit" class="submit-btn">
+            </form>
+    </body>
+</html>
